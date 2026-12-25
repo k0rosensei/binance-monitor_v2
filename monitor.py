@@ -3,7 +3,7 @@ import json
 from datetime import datetime, timezone, timedelta
 import requests
 
-PORTFOLIO_ID = "5170016259600335617"
+PORTFOLIO_ID = "5326578112370546433"
 BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
 STATE_FILE = "last_state.json"
